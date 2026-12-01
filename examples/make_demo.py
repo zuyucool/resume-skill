@@ -1,6 +1,7 @@
 # -*- coding: utf-8 -*-
-"""生成 demo-project（全部为虚构数据，可直接分享）。
+"""生成 demo-project（完全虚构，可直接分享）。
 
+人物、公司、学校、经历均为虚构，且刻意避开真实用户的行业与职业路径。
 运行：python examples/make_demo.py
 """
 
@@ -14,7 +15,7 @@ TITLES = {
     "summary": "个人简介",
     "competencies": "核心能力",
     "jobs": "工作经历",
-    "cases": "代表性研究",
+    "cases": "代表性项目",
     "awards": "荣誉与奖励",
     "education": "教育背景",
     "certs": "证书与语言",
@@ -30,107 +31,109 @@ def main() -> None:
     write("resume-content.json", {
         "schema_version": "1.0",
         "header": {
-            "name": "张三",
-            "role": "信用研究 / 固定收益投资",
-            "meta": "上海｜1990.01｜男",
+            "name": "林晓",
+            "role": "产品经理 / 用户增长",
+            "meta": "杭州｜1994.06｜女",
             "phone": "138-0000-0000",
             "email": "demo@example.com",
-            "creds": "FRM｜证券从业资格｜基金从业资格",
-            "badge": "FRM",
+            "creds": "PMP｜CET6",
+            "badge": "PMP",
             "photo": "",
         },
-        "summary": "示例候选人，多年信用研究与固定收益研究经验，覆盖产业债、城投债、金融债与高收益债；"
-                   "熟悉评级、估值、利差与组合风险跟踪，具备 Python 数据分析与报告生产经验。",
+        "summary": "示例候选人，多年 B2C 产品与用户增长经验，覆盖会员、教育内容与数据产品；"
+                   "熟悉用户调研、增长实验、留存分析与跨团队协作，具备 SQL/Python 数据分析与需求管理经验。",
         "competencies": [
-            {"label": "信用研究", "detail": "产业债、城投债、金融债、高收益债"},
-            {"label": "固定收益投资", "detail": "估值、利差、资产配置"},
-            {"label": "组合风险管理", "detail": "市场监控、信用预警、行业排查"},
-            {"label": "财务与建模", "detail": "财务分析、Python 数据处理"},
-            {"label": "研究报告", "detail": "深度报告、专题研究、路演材料"},
-            {"label": "质控与协作", "detail": "报告审阅、项目质控、跨团队协作"},
+            {"label": "产品规划", "detail": "需求分析、路线图、版本管理"},
+            {"label": "用户增长", "detail": "拉新、转化、留存、召回"},
+            {"label": "数据分析", "detail": "SQL、Python、指标口径"},
+            {"label": "实验方法", "detail": "A/B 测试、漏斗分析、归因"},
+            {"label": "项目管理", "detail": "跨团队协作、里程碑、风险管理"},
+            {"label": "内容产品", "detail": "课程、社区、内容生态"},
         ],
         "jobs": [
             {
-                "company": "示例证券",
-                "role": "固定收益部 · 信用研究员",
-                "date": "2022.01—至今",
+                "company": "星野科技（虚构）",
+                "role": "高级产品经理",
+                "date": "2023.03—至今",
                 "claim_ids": [],
                 "bullets": [
-                    {"text": "覆盖产业债与城投债信用研究，撰写发行人分析与行业专题报告。", "claim_ids": []},
-                    {"text": "跟踪组合主体估值与利差变化，参与信用风险预警与行业风险排查。", "claim_ids": []},
-                    {"text": "参与信用债定价因子与评级模型维护，支持投资经理决策。", "claim_ids": []},
+                    {"text": "参与会员增长产品，参与搭建 A/B 实验与留存分析体系。", "claim_ids": []},
+                    {"text": "参与年度增长路线图，协调研发、体验与运营完成版本上线。", "claim_ids": []},
+                    {"text": "维护核心指标看板，支持周度复盘与策略调整。", "claim_ids": []},
                 ],
             },
             {
-                "company": "示例信托",
-                "role": "信用研究部 · 高级研究员",
-                "date": "2019.01—2021.12",
+                "company": "云帆教育（虚构）",
+                "role": "产品经理",
+                "date": "2020.07—2023.02",
                 "claim_ids": [],
                 "bullets": [
-                    {"text": "参与城投与产业债研究，完成年度行业信用政策梳理。", "claim_ids": []},
-                    {"text": "跟踪组合信用风险，参与风险预警与处置方案讨论。", "claim_ids": []},
-                    {"text": "参与信用债管理系统需求梳理与数据校验。", "claim_ids": []},
+                    {"text": "参与课程转化链路，完成用户调研与需求优先级排序。", "claim_ids": []},
+                    {"text": "参与转化漏斗优化，推动落地页与推荐策略迭代。", "claim_ids": []},
+                    {"text": "参与搭建用户反馈闭环，支持内容与运营团队。", "claim_ids": []},
                 ],
             },
             {
-                "company": "示例评级",
-                "role": "评级分析师",
-                "date": "2017.01—2018.12",
+                "company": "青禾文化（虚构）",
+                "role": "产品助理",
+                "date": "2018.07—2020.06",
                 "claim_ids": [],
                 "bullets": [
-                    {"text": "撰写发行人评级报告，分析财务与经营风险。", "claim_ids": []},
-                    {"text": "参与评级委员会会议，完成受评企业评级表决。", "claim_ids": []},
-                    {"text": "开展行业信用政策研究，形成行业风险提示。", "claim_ids": []},
+                    {"text": "参与内容社区需求文档、原型与上线协调。", "claim_ids": []},
+                    {"text": "跟踪内容数据，输出周报与竞品分析。", "claim_ids": []},
                 ],
             },
             {
-                "company": "示例银行",
-                "role": "管理培训生",
-                "date": "2015.01—2016.12",
+                "company": "北岸数据（虚构）",
+                "role": "数据分析实习生",
+                "date": "2016.07—2018.06",
                 "claim_ids": [],
                 "bullets": [
-                    {"text": "轮岗公司金融与风险管理，参与客户信用调查。", "claim_ids": []},
-                    {"text": "整理行业与客户数据，支持授信报告撰写。", "claim_ids": []},
+                    {"text": "使用 SQL 完成用户与内容数据提取。", "claim_ids": []},
+                    {"text": "维护日报/周报看板，支持业务复盘。", "claim_ids": []},
                 ],
             },
         ],
         "cases": [
             {
-                "title": "城投债区域分化研究",
-                "body": "从财政、债务与流动性三个维度梳理区域分化，形成区域筛选框架与风险提示，"
-                        "用于组合主体跟踪与投研讨论。",
+                "title": "会员留存实验体系",
+                "body": "梳理会员生命周期与关键指标，制定分层实验与留存分析模板，"
+                        "支持运营按周复盘并调整触达策略。",
                 "claim_ids": [],
             },
             {
-                "title": "产业债信用利差跟踪",
-                "body": "维护行业利差跟踪表，比较历史分位与基本面变化，识别估值偏离与信用风险。",
+                "title": "课程转化漏斗优化",
+                "body": "拆解试听、下单、完课三段漏斗，结合用户访谈与埋点数据，"
+                        "推动落地页和推荐策略迭代。",
                 "claim_ids": [],
             },
             {
-                "title": "评级模型与数据库维护",
-                "body": "参与城投评级模型与信用债数据库维护，完成数据校验、指标更新与模型回测。",
+                "title": "用户调研与画像",
+                "body": "完成新用户与沉默用户访谈，整理需求分层与画像标签，"
+                        "为内容选题和增长策略提供依据。",
                 "claim_ids": [],
             },
             {
-                "title": "高收益债风险复盘",
-                "body": "复盘高收益债信用事件，梳理财务造假、治理风险与流动性冲击的预警信号。",
+                "title": "指标看板与口径治理",
+                "body": "统一核心指标定义与数据来源，维护周报看板，"
+                        "减少跨团队口径争议并提升复盘效率。",
                 "claim_ids": [],
             },
         ],
         "awards": [
-            {"year": "2023", "text": "示例证券 年度优秀研究员", "claim_ids": []},
-            {"year": "2021", "text": "示例信托 年度优秀员工", "claim_ids": []},
-            {"year": "2018", "text": "示例评级 优秀分析师", "claim_ids": []},
-            {"year": "2014", "text": "示例大学 一等奖学金", "claim_ids": []},
+            {"year": "2024", "text": "星野科技 年度优秀员工", "claim_ids": []},
+            {"year": "2022", "text": "云帆教育 增长项目奖", "claim_ids": []},
+            {"year": "2016", "text": "示例大学 一等奖学金", "claim_ids": []},
+            {"year": "2015", "text": "示例大学 优秀学生干部", "claim_ids": []},
         ],
         "education": [
-            {"school": "示例大学", "degree": "金融学 硕士", "date": "2012.09—2014.06", "claim_ids": []},
-            {"school": "示例大学", "degree": "经济学 学士", "date": "2008.09—2012.06", "claim_ids": []},
-            {"school": "示例学院", "degree": "金融分析 证书项目", "date": "2014.09—2015.06", "claim_ids": []},
+            {"school": "示例大学", "degree": "信息管理 学士", "date": "2012.09—2016.06", "claim_ids": []},
+            {"school": "示例大学", "degree": "数据分析 证书项目", "date": "2017.09—2018.06", "claim_ids": []},
+            {"school": "示例学院", "degree": "产品管理 进修", "date": "2019.09—2020.06", "claim_ids": []},
         ],
         "certs": [
-            {"label": "专业资质", "detail": "FRM；证券从业资格；基金从业资格", "claim_ids": []},
-            {"label": "语言", "detail": "CET6；IELTS 6.5", "claim_ids": []},
+            {"label": "专业资质", "detail": "PMP；CET6", "claim_ids": []},
+            {"label": "工具", "detail": "SQL；Python；Tableau（示例）", "claim_ids": []},
         ],
         "section_order": ["summary", "competencies", "jobs", "cases", "awards", "education", "certs"],
         "section_titles": TITLES,
@@ -138,14 +141,14 @@ def main() -> None:
 
     write("claims-ledger.json", {
         "meta": {
-            "candidate": "张三（虚构）",
+            "candidate": "林晓（虚构）",
             "note": "demo 数据，全部虚构；仅用于安装与渲染测试，不可当真实简历投递。",
         },
         "claims": [
             {
                 "id": "demo-01",
-                "source_fact": "示例证券 2022.01—至今 信用研究员",
-                "candidate_wording": "覆盖产业债与城投债信用研究，撰写发行人分析与行业专题报告。",
+                "source_fact": "星野科技（虚构）2023.03—至今 高级产品经理",
+                "candidate_wording": "负责会员增长产品，搭建 A/B 实验与留存分析体系。",
                 "sources": ["demo"],
                 "responsibility_level": "参与",
                 "verification_status": "已确认",
@@ -175,15 +178,15 @@ def main() -> None:
             "soft": "#EAF6FA", "soft2": "#FFF6EC",
         },
         "photo": {"path": "", "in_pdf": False, "in_docx": False},
-        "header": {"badge": "FRM", "show_badge": True},
-        "footer": {"name": "张三", "role": "信用研究 / 固定收益投资", "page_numbers": True},
+        "header": {"badge": "PMP", "show_badge": True},
+        "footer": {"name": "林晓", "role": "产品经理 / 用户增长", "page_numbers": True},
         "outputs": {"md": True, "docx": True, "pdf": True, "html": True, "txt": True},
         "disclaimer": {"mentor_in_docx": True, "mentor_in_pdf": True, "beautify_in_docx": True},
     })
 
     (BASE / "README.md").write_text(
-        "# Demo 项目（虚构数据）\n\n"
-        "这是给新用户试跑用的最小项目，**全部数据虚构**，可直接分享。\n\n"
+        "# Demo 项目（完全虚构）\n\n"
+        "这是给新用户试跑用的最小项目，**人物、公司、学校、经历全部虚构**，可直接分享。\n\n"
         "## 怎么用\n\n"
         "1. 把本目录复制成你的项目目录；\n"
         "2. 替换 `resume-content.json`、`claims-ledger.json`、`profile.json`；\n"

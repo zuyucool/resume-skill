@@ -17,6 +17,10 @@
 
 ## 快速开始
 
+### Windows 双击入口
+
+不想敲命令：双击 `start.cmd`，按菜单选“建项目 / 体检 / 导师稿 / 正式稿 / 打开输出”。
+
 ### OpenCode 版
 
 1. 把 `resume` 文件夹放到 OpenCode 的 skills 目录；
@@ -58,6 +62,16 @@ python resume.py build --project .\my-resume --mode mentor --layout classic-2p
 ```powershell
 python resume.py layouts
 ```
+
+## 成品样例
+
+不用安装，先看效果（全部虚构数据）：
+
+| 版式 | 样例 |
+|---|---|
+| classic-2p | [`samples/classic-2p.pdf`](samples/classic-2p.pdf) · [`.docx`](samples/classic-2p.docx) |
+| compact-1p | [`samples/compact-1p.pdf`](samples/compact-1p.pdf) · [`.docx`](samples/compact-1p.docx) |
+| sidebar-2p | [`samples/sidebar-2p.pdf`](samples/sidebar-2p.pdf) |
 
 ## 安装说明
 

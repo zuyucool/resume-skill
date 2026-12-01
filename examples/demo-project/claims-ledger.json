@@ -1,13 +1,13 @@
 {
   "meta": {
-    "candidate": "张三（虚构）",
+    "candidate": "林晓（虚构）",
     "note": "demo 数据，全部虚构；仅用于安装与渲染测试，不可当真实简历投递。"
   },
   "claims": [
     {
       "id": "demo-01",
-      "source_fact": "示例证券 2022.01—至今 信用研究员",
-      "candidate_wording": "覆盖产业债与城投债信用研究，撰写发行人分析与行业专题报告。",
+      "source_fact": "星野科技（虚构）2023.03—至今 高级产品经理",
+      "candidate_wording": "负责会员增长产品，搭建 A/B 实验与留存分析体系。",
       "sources": [
         "demo"
       ],

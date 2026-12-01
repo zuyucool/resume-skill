@@ -50,6 +50,21 @@ def default_layout(profile: Path) -> str:
         return "classic-2p"
 
 
+def missing_runtime() -> list[str]:
+    import importlib.util
+    return [name for name in ("docx", "fitz", "playwright")
+            if importlib.util.find_spec(name) is None]
+
+
+def runtime_guard() -> bool:
+    missing = missing_runtime()
+    if not missing:
+        return True
+    print("MISSING_DEPENDENCIES: " + ", ".join(missing), file=sys.stderr)
+    print("Run: python -m pip install -r requirements.txt", file=sys.stderr)
+    return False
+
+
 def cmd_init(args) -> int:
     dest = Path(args.dest).resolve()
     if dest.exists() and any(dest.iterdir()) and not args.force:
@@ -128,6 +143,8 @@ def cmd_qc(args) -> int:
 
 
 def cmd_render(args) -> int:
+    if not runtime_guard():
+        return 2
     project, content, profile, _ = resolve_project(args)
     layout = args.layout or default_layout(profile)
     outdir = Path(args.outdir) if args.outdir else project / "_out" / f"{args.mode}-{layout}"
@@ -146,6 +163,8 @@ def cmd_render(args) -> int:
 
 
 def cmd_build(args) -> int:
+    if not runtime_guard():
+        return 2
     project, content, profile, ledger = resolve_project(args)
     layout = args.layout or default_layout(profile)
     outdir = Path(args.outdir) if args.outdir else project / "_out" / f"{args.mode}-{layout}"

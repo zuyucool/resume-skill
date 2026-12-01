@@ -42,12 +42,12 @@
     "in_docx": false
   },
   "header": {
-    "badge": "FRM",
+    "badge": "PMP",
     "show_badge": true
   },
   "footer": {
-    "name": "张三",
-    "role": "信用研究 / 固定收益投资",
+    "name": "林晓",
+    "role": "产品经理 / 用户增长",
     "page_numbers": true
   },
   "outputs": {

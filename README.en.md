@@ -17,6 +17,10 @@ English | [中文](README.md)
 
 ## Quick start
 
+### Windows double-click
+
+Do not want a terminal? Double-click `start.cmd` and use the menu: create project / doctor / mentor draft / final review / open output.
+
 ### OpenCode edition
 
 1. Put the `resume` folder under your OpenCode skills directory.
@@ -58,6 +62,16 @@ See [`INSTALL-generic.md`](INSTALL-generic.md).
 ```powershell
 python resume.py layouts
 ```
+
+## Samples
+
+Preview the three layouts before installing (all fictional data):
+
+| Layout | Sample |
+|---|---|
+| classic-2p | [`samples/classic-2p.pdf`](samples/classic-2p.pdf) · [`.docx`](samples/classic-2p.docx) |
+| compact-1p | [`samples/compact-1p.pdf`](samples/compact-1p.pdf) · [`.docx`](samples/compact-1p.docx) |
+| sidebar-2p | [`samples/sidebar-2p.pdf`](samples/sidebar-2p.pdf) |
 
 ## Language
 

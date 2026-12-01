@@ -23,11 +23,16 @@ import mimetypes
 import sys
 from pathlib import Path
 
-from docx import Document
-from docx.enum.text import WD_TAB_ALIGNMENT
-from docx.oxml import OxmlElement
-from docx.oxml.ns import qn
-from docx.shared import Cm, Mm, Pt, RGBColor
+try:
+    from docx import Document
+    from docx.enum.text import WD_TAB_ALIGNMENT
+    from docx.oxml import OxmlElement
+    from docx.oxml.ns import qn
+    from docx.shared import Cm, Mm, Pt, RGBColor
+except ImportError:
+    print("MISSING_DEPENDENCY: python-docx. Run: python -m pip install -r requirements.txt",
+          file=sys.stderr)
+    raise SystemExit(2)
 
 DEFAULT_TITLES = {
     "summary": "个人简介",

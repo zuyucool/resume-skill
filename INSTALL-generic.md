@@ -46,6 +46,8 @@ python resume.py layouts
 
 `doctor` 会检查 Python、依赖、Edge/Word、模板和 demo。
 
+> Windows 也可以直接双击 `start.cmd`，用菜单完成建项目、体检、出稿和打开输出目录。
+
 ## 3. 建项目
 
 ```powershell

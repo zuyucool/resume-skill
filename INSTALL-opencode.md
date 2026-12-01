@@ -34,6 +34,8 @@ powershell -ExecutionPolicy Bypass -File .\install.ps1
 
 脚本会检查 Python、安装依赖、检查 Edge/Word，并跑三组测试；没有 Edge 时自动装 Playwright Chromium。
 
+> Windows 也可以直接双击 `start.cmd`，用菜单建项目、体检、出稿。
+
 ### 第 3 步：注册到 OpenCode
 
 在 `opencode.json` 里加：
