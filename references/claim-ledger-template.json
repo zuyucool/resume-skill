@@ -1,0 +1,23 @@
+{
+  "meta": {
+    "candidate": "【待补：候选人代号，不要写真实敏感信息】",
+    "target_role": "【待补：目标岗位】",
+    "created": "【待补：YYYY-MM-DD】",
+    "note": "只保存定位证据所需信息；不保存密码、验证码、邮件全文、客户数据。责任级别默认待本人确认，建账本时逐条确认。"
+  },
+  "claims": [
+    {
+      "id": "claim-project-001",
+      "source_fact": "【待补：用户原始事实，原文照录，不包装】",
+      "candidate_wording": "【待确认：候选表述：未确认前不进定稿】",
+      "sources": ["【待补：文件名 / URL / 用户口述 / 可提供证明】"],
+      "responsibility_level": "待本人确认",
+      "verification_status": "待确认",
+      "boundary": "【待本人确认：团队做了什么：本人做了什么】",
+      "allowed_uses": ["审计稿", "带占位符的内部草稿"],
+      "interview_details": "【待补：决策、难点、验证、结果】",
+      "risk_notes": "【待补：冲突、缺口或成稿前必须处理的问题】",
+      "last_verified": null
+    }
+  ]
+}

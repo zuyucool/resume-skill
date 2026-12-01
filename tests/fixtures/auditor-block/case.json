@@ -1,0 +1,6 @@
+{
+  "mode": "auditor",
+  "stage": "final",
+  "expected_status": "blocked",
+  "expected_exit": 20
+}

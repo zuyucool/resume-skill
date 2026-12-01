@@ -1,0 +1,19 @@
+{
+  "id": "sidebar-2p",
+  "name": "侧栏双页",
+  "description": "左 33% 信息栏 + 右 67% 经历；视觉型，仅 HTML/PDF；不用于 auditor，不出 DOCX。",
+  "ats_safe": false,
+  "docx_supported": false,
+  "target_pages": 2,
+  "page_rule": "exact",
+  "html_variant": "sidebar",
+  "sidebar_pages": {
+    "page1_side": ["competencies", "certs"],
+    "page1_main": ["summary", "jobs"],
+    "page2_full": ["cases", "awards", "education"]
+  },
+  "css": ["../base.css", "style.css"],
+  "pdf_margins_mm": {"top": 8, "right": 8, "bottom": 10, "left": 8},
+  "docx": {"supported": false},
+  "content_limits": {}
+}

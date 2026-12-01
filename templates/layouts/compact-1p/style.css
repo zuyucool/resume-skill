@@ -1,0 +1,27 @@
+body{font-size:9.2pt;line-height:1.4}
+.resume{padding:10mm 12mm;min-height:297mm}
+.hero{padding:3.5mm 4.5mm;border-radius:2mm}
+h1{font-size:20pt}
+.badge{font-size:7pt;padding:.8mm 1.6mm}
+.role{font-size:10pt;margin-top:1mm}
+.contact{font-size:7.8pt;line-height:1.35;margin-top:.6mm}
+.photo{width:18mm;height:24mm}
+section{margin-top:3mm}
+h2{font-size:10pt;margin-bottom:1.6mm}
+h2::before{width:2mm;height:2mm}
+.summary{padding:2.2mm 3mm;font-size:8.8pt;line-height:1.5}
+.comps{font-size:8.6pt;gap:1mm 6mm}
+.comp{margin:0}
+.job{margin-bottom:2.2mm}
+.job-title{font-size:9.3pt}
+.job-date,.edu-date{font-size:8pt}
+.job ul{margin-top:.8mm}
+.job li{font-size:8.7pt;line-height:1.42;margin:.45mm 0}
+.case{margin-bottom:1.8mm}
+.case h3{font-size:9pt}
+.case p{font-size:8.6pt;line-height:1.45;margin-top:.5mm}
+.plain li{font-size:8.6pt;margin:.6mm 0}
+.year{font-size:8pt;min-width:9mm}
+.edu{font-size:8.7pt;padding:.7mm 0}
+.cert{font-size:8.7pt;line-height:1.5}
+@media print{.resume{padding:0;min-height:0}}

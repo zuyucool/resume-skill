@@ -1,0 +1,6 @@
+{
+  "mode": "auditor",
+  "stage": "final",
+  "expected_status": "ready",
+  "expected_exit": 0
+}

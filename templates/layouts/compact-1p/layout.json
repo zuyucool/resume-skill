@@ -1,0 +1,68 @@
+{
+  "id": "compact-1p",
+  "name": "紧凑一页",
+  "description": "单栏 A4 一页；保留全部经历，代表性研究/荣誉各留 2 条、每段经历最多 2 条 bullet；DOCX 可二编。",
+  "ats_safe": true,
+  "docx_supported": true,
+  "target_pages": 1,
+  "page_rule": "exact",
+  "html_variant": "single",
+  "css": [
+    "../base.css",
+    "style.css"
+  ],
+  "pdf_margins_mm": {
+    "top": 10,
+    "right": 12,
+    "bottom": 10,
+    "left": 12
+  },
+  "docx": {
+    "template": "resume-base.docx",
+    "margins_mm": {
+      "top": 6,
+      "right": 8,
+      "bottom": 6,
+      "left": 8
+    },
+    "photo_width_mm": 14,
+    "style_sizes": {
+      "Resume Name": 17,
+      "Resume Role": 9,
+      "Resume Contact": 7,
+      "Resume Section": 9,
+      "Resume Job": 8.4,
+      "Resume Body": 7.8,
+      "Resume Bullet": 7.8
+    },
+    "style_line_spacing": {
+      "Resume Body": 1.18,
+      "Resume Bullet": 1.18,
+      "Resume Job": 1.15
+    },
+    "style_space": {
+      "Resume Section": {
+        "before": 1.5,
+        "after": 0.5
+      },
+      "Resume Job": {
+        "before": 0.5,
+        "after": 0
+      },
+      "Resume Body": {
+        "before": 0,
+        "after": 0
+      },
+      "Resume Bullet": {
+        "before": 0,
+        "after": 0
+      }
+    }
+  },
+  "content_limits": {
+    "cases": 1,
+    "awards": 1,
+    "bullets_per_job": 2,
+    "competencies": 4
+  }
+}

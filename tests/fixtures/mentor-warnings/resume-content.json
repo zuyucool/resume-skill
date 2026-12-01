@@ -1,0 +1,62 @@
+{
+  "schema_version": "1.0",
+  "header": {
+    "name": "测试候选人",
+    "role": "信用研究",
+    "meta": "北京",
+    "phone": "138-0000-0000",
+    "email": "test@example.com",
+    "creds": "FRM"
+  },
+  "summary": "信用研究候选人。",
+  "competencies": [
+    {
+      "label": "信用研究",
+      "detail": "城投债、产业债",
+      "claim_ids": [
+        "c1"
+      ]
+    }
+  ],
+  "jobs": [
+    {
+      "company": "测试机构",
+      "role": "信用研究",
+      "date": "2024.01—2025.12",
+      "claim_ids": [
+        "c1"
+      ],
+      "bullets": [
+        {
+          "text": "参与城投债研究。",
+          "claim_ids": [
+            "c1"
+          ]
+        }
+      ]
+    }
+  ],
+  "education": [
+    {
+      "school": "测试大学",
+      "degree": "金融学 硕士",
+      "date": "2018.09—2020.06",
+      "claim_ids": []
+    }
+  ],
+  "section_order": [
+    "summary",
+    "competencies",
+    "jobs",
+    "education"
+  ],
+  "section_titles": {
+    "summary": "个人简介",
+    "competencies": "核心能力",
+    "jobs": "工作经历",
+    "cases": "代表性研究",
+    "awards": "荣誉与奖励",
+    "education": "教育背景",
+    "certs": "证书与语言"
+  }
+}

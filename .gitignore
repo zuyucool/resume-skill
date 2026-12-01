@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+*.pyo
+*.bak-*
+_archive/
+_drafts/
+_audit/
+tests/.tmp/
+tests/fixtures/*/qc*.json
+tests/fixtures/*/_audit/
+.DS_Store
+*.log

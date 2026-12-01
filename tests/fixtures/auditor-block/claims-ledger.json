@@ -1,0 +1,20 @@
+{
+  "meta": {
+    "candidate": "测试候选人",
+    "note": "fixture"
+  },
+  "claims": [
+    {
+      "id": "c1",
+      "source_fact": "2024-2025 参与城投债评级模型建设，覆盖 12 家平台",
+      "candidate_wording": "参与城投债评级模型建设，覆盖 12 家平台。",
+      "sources": [
+        "fixture"
+      ],
+      "responsibility_level": "参与",
+      "verification_status": "已确认",
+      "boundary": "参与模型建设",
+      "last_verified": "2026-11-30"
+    }
+  ]
+}

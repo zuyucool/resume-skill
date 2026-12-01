@@ -1,0 +1,9 @@
+{
+  "fact_check": false,
+  "boundary_check": false,
+  "final_approval": false,
+  "signed_by": "",
+  "signed_at": "",
+  "method": "manual",
+  "note": "内部/合规审计记录；普通用户用 --confirm 自动生成，不需要手动填写。"
+}

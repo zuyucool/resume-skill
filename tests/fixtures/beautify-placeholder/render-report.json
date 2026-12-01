@@ -1,0 +1,32 @@
+{
+  "target_pages": 1,
+  "pdf_pages": 1,
+  "text_layer_chars": 320,
+  "overflow": [],
+  "formats": {
+    "md": {
+      "ok": true
+    },
+    "docx": {
+      "ok": true,
+      "tables": 0,
+      "textboxes": 0,
+      "heading_styles": [
+        "Heading 1"
+      ],
+      "page_count_verified": false,
+      "editable": true
+    },
+    "html": {
+      "ok": true
+    },
+    "pdf": {
+      "ok": true
+    },
+    "txt": {
+      "ok": true,
+      "has_photo": false,
+      "has_disclaimer": false
+    }
+  }
+}

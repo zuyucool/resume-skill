@@ -1,0 +1,20 @@
+{
+  "id": "classic-2p",
+  "name": "稳健双页",
+  "description": "单栏 A4 两页；适合金融/信用研究正式投递；DOCX 可二编。",
+  "ats_safe": true,
+  "docx_supported": true,
+  "target_pages": 2,
+  "page_rule": "max",
+  "html_variant": "single",
+  "css": ["../base.css", "style.css"],
+  "pdf_margins_mm": {"top": 14, "right": 17, "bottom": 15, "left": 17},
+  "docx": {
+    "template": "resume-base.docx",
+    "margins_mm": {"top": 12, "right": 16, "bottom": 12, "left": 16},
+    "photo_width_mm": 24,
+    "style_sizes": {},
+    "style_line_spacing": {}
+  },
+  "content_limits": {}
+}

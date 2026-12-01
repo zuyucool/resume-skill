@@ -1,0 +1,20 @@
+{
+  "meta": {
+    "candidate": "张三（虚构）",
+    "note": "demo 数据，全部虚构；仅用于安装与渲染测试，不可当真实简历投递。"
+  },
+  "claims": [
+    {
+      "id": "demo-01",
+      "source_fact": "示例证券 2022.01—至今 信用研究员",
+      "candidate_wording": "覆盖产业债与城投债信用研究，撰写发行人分析与行业专题报告。",
+      "sources": [
+        "demo"
+      ],
+      "responsibility_level": "参与",
+      "verification_status": "已确认",
+      "boundary": "demo 数据",
+      "last_verified": "2026-12-01"
+    }
+  ]
+}

@@ -1,0 +1,482 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="author" content="Yu">
+<title>简历 Skill 安装与使用说明</title>
+<style>
+  :root{
+    --ink:#1f2d36; --muted:#667985; --accent:#2e86ab; --accent2:#4fa8a0;
+    --warm:#f2a65a; --line:#d9e8ee; --soft:#eef8fb; --paper:#ffffff;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0;background:#fff;color:var(--ink);
+    font-family:"Microsoft YaHei","PingFang SC","Noto Sans CJK SC",sans-serif;
+    font-size:10pt;line-height:1.62;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  a{color:var(--accent);text-decoration:none}
+  .cover{min-height:245mm;display:flex;flex-direction:column;justify-content:space-between;
+    padding:14mm 12mm;border-radius:4mm;overflow:hidden;position:relative;
+    background:linear-gradient(135deg,#eaf6fa 0%,#f8fcfd 55%,#fff6ec 100%)}
+  .cover::after{content:"";position:absolute;left:0;right:0;bottom:0;height:4mm;
+    background:linear-gradient(90deg,var(--accent),var(--accent2),var(--warm))}
+  .kicker{font-size:9pt;letter-spacing:.18em;color:var(--accent);font-weight:700}
+  h1{font-size:31pt;line-height:1.15;margin:4mm 0 3mm;letter-spacing:.02em}
+  .sub{font-size:13pt;color:var(--muted);line-height:1.6;max-width:150mm}
+  .cover-meta{display:flex;gap:4mm;flex-wrap:wrap;margin-top:8mm}
+  .pill{display:inline-block;padding:1.6mm 3.2mm;border:1px solid var(--accent);
+    color:var(--accent);border-radius:2mm;font-size:8.5pt;background:#fff}
+  .cover-foot{font-size:8.5pt;color:var(--muted);display:flex;justify-content:space-between;gap:6mm}
+  .page-break{break-before:page}
+  h2{font-size:16pt;margin:0 0 4mm;padding-bottom:2.5mm;border-bottom:1px solid var(--line);
+    display:flex;align-items:baseline;gap:3mm}
+  h2 .no{font-size:9pt;color:var(--accent);letter-spacing:.08em}
+  h3{font-size:11.5pt;margin:6mm 0 2.5mm;color:var(--ink)}
+  p{margin:0 0 3mm}
+  .lead{font-size:10.5pt;color:#33434d}
+  .small{font-size:8.8pt;color:var(--muted)}
+  .grid2{display:grid;grid-template-columns:1fr 1fr;gap:5mm}
+  .card{border:1px solid var(--line);border-radius:2.5mm;padding:4mm 4.5mm;background:#fff;
+    break-inside:avoid}
+  .card h3{margin-top:0}
+  .card .tag{font-size:8pt;color:var(--accent);letter-spacing:.08em;font-weight:700}
+  .callout{padding:3.5mm 4mm;border-left:3px solid var(--accent);background:var(--soft);
+    border-radius:1.5mm;margin:4mm 0;break-inside:avoid}
+  .warn{border-left-color:var(--warm);background:#fff8ee}
+  .danger{border-left-color:#c0392b;background:#fdf0ee}
+  table{width:100%;border-collapse:collapse;margin:3mm 0 4mm;font-size:9pt;break-inside:avoid}
+  th,td{border-bottom:1px solid var(--line);padding:2.2mm 2.4mm;text-align:left;vertical-align:top}
+  th{background:#f4fafc;color:#31444f;font-weight:700}
+  tr:last-child td{border-bottom:0}
+  code{font-family:Consolas,"Courier New",monospace;font-size:9pt;background:#f2f6f8;
+    padding:.4mm 1.2mm;border-radius:1mm;color:#1d4f63}
+  pre{margin:2.5mm 0 4mm;padding:3.2mm 4mm;border-radius:2mm;background:#1f2d36;color:#eaf6fa;
+    font-family:Consolas,"Courier New",monospace;font-size:8.4pt;line-height:1.55;
+    white-space:pre-wrap;word-break:break-word;break-inside:avoid}
+  pre .c{color:#9fc7d8}
+  ul,ol{margin:0 0 3mm;padding-left:5mm}
+  li{margin:1.2mm 0}
+  .toc{display:grid;grid-template-columns:1fr 1fr;gap:2mm 8mm;font-size:9.5pt}
+  .toc div{display:flex;justify-content:space-between;border-bottom:1px dotted var(--line);padding:1.6mm 0}
+  .toc span:last-child{color:var(--muted)}
+  .kv{display:grid;grid-template-columns:34mm 1fr;gap:1.2mm 4mm;font-size:9.2pt}
+  .kv b{color:#31444f}
+  .check{list-style:none;padding-left:0}
+  .check li::before{content:"✓";color:var(--accent2);font-weight:700;margin-right:2.5mm}
+  .footer-note{margin-top:8mm;padding-top:3mm;border-top:1px solid var(--line);font-size:8.2pt;color:var(--muted)}
+  .two-col{columns:2;column-gap:8mm}
+  .two-col .card{break-inside:avoid;margin-bottom:4mm}
+  @media print{
+    body{background:#fff}
+    .cover{min-height:245mm}
+  }
+  @page{size:A4}
+</style>
+</head>
+<body>
+
+<!-- ================= 封面 ================= -->
+<section class="cover">
+  <div>
+    <div class="kicker">RESUME SKILL · INSTALL &amp; USE</div>
+    <h1>简历 Skill<br>安装与使用说明</h1>
+    <p class="sub">一套核心，两种入口：<b>OpenCode 版</b>适合对话触发，<b>通用 CLI 版</b>适合任何编辑器、Agent 或手动使用。正常出稿不需要签字，只有正式投递终审才需要一句“确认无误”。</p>
+    <div class="cover-meta">
+      <span class="pill">版本 2.0</span>
+      <span class="pill">Python 3.10+</span>
+      <span class="pill">MD / DOCX / PDF / HTML / TXT</span>
+      <span class="pill">三套版式</span>
+    </div>
+  </div>
+  <div>
+    <div class="toc">
+      <div><span>1. 30 秒选版本</span><span>2</span></div>
+      <div><span>2. 共同准备</span><span>2</span></div>
+      <div><span>3. 路线 A：OpenCode 版</span><span>3</span></div>
+      <div><span>4. 路线 B：通用 CLI 版</span><span>5</span></div>
+      <div><span>5. 三种用法与确认</span><span>7</span></div>
+      <div><span>6. 三种版式</span><span>8</span></div>
+      <div><span>7. 文件与修改</span><span>9</span></div>
+      <div><span>8. 常见问题</span><span>10</span></div>
+      <div><span>9. 命令速查</span><span>11</span></div>
+      <div><span>10. 安全与打包</span><span>12</span></div>
+      <div><span>11. 反馈与版本</span><span>13</span></div>
+    </div>
+    <div class="cover-foot" style="margin-top:10mm">
+      <span>简历 Skill · 安装与使用说明</span>
+      <span>2026-12</span>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 1 ================= -->
+<section class="page-break">
+  <h2><span class="no">01</span> 30 秒选版本</h2>
+  <p class="lead">两个版本共用同一套核心脚本、模板和示例项目；功能一样，只是入口不同。你只需要装一个。</p>
+  <table>
+    <thead><tr><th style="width:22%">版本</th><th style="width:34%">适合谁</th><th>入口</th></tr></thead>
+    <tbody>
+      <tr><td><b>OpenCode 版</b></td><td>已经在用 OpenCode，希望通过对话触发</td><td>说“用 resume Skill，帮我做简历”</td></tr>
+      <tr><td><b>通用 CLI 版</b></td><td>不用 OpenCode；Cursor / Claude Code / VS Code / 脚本 / 手动</td><td><code>python resume.py build ...</code></td></tr>
+    </tbody>
+  </table>
+  <div class="callout">
+    <b>最快判断：</b>你会说“用 resume Skill”并且 OpenCode 能识别 → 选 A；你更习惯敲命令，或想接别的 Agent → 选 B。
+  </div>
+
+  <h2 style="margin-top:10mm"><span class="no">02</span> 共同准备</h2>
+  <table>
+    <thead><tr><th style="width:26%">项</th><th>要求</th></tr></thead>
+    <tbody>
+      <tr><td>Python</td><td>3.10+（3.12 已验证）；安装时勾选 Add to PATH</td></tr>
+      <tr><td>PDF 渲染</td><td>Microsoft Edge；没有 Edge 时用 Playwright Chromium</td></tr>
+      <tr><td>Word</td><td>可选，只影响 DOCX 页数校验；不影响出 PDF/DOCX</td></tr>
+      <tr><td>系统</td><td>Windows 10/11 推荐；macOS/Linux 用通用 CLI 版手动装依赖</td></tr>
+    </tbody>
+  </table>
+  <div class="callout warn">
+    <b>先记住：</b>不要把自己的真实简历目录打包给别人。真实目录里有手机号、邮箱、生日、证件照和原始简历；分享只发 Skill 和虚构的 <code>demo-project</code>。
+  </div>
+</section>
+
+<!-- ================= 3 ================= -->
+<section class="page-break">
+  <h2><span class="no">03</span> 路线 A：OpenCode 版</h2>
+  <h3>A1. 放 Skill</h3>
+  <p>把 <code>resume</code> 文件夹放到一个 skills 目录：</p>
+<pre>C:\Users\你的用户名\opencode-skills\resume\
+├── SKILL.md
+├── resume.py
+├── scripts\
+├── templates\
+└── examples\</pre>
+
+  <h3>A2. 一键安装</h3>
+<pre>cd C:\Users\你的用户名\opencode-skills\resume
+powershell -ExecutionPolicy Bypass -File .\install.ps1</pre>
+  <p>脚本会自动检查 Python、安装依赖、检查 Edge/Word，并跑三组测试；没有 Edge 时会自动安装 Playwright Chromium。</p>
+
+  <h3>A3. 注册到 OpenCode</h3>
+  <p>在 <code>opencode.json</code> 里加：</p>
+<pre>{
+  "skills": {
+    "paths": [
+      "C:\\Users\\你的用户名\\opencode-skills"
+    ]
+  }
+}</pre>
+  <div class="callout">
+    填的是 <code>resume</code> 的<b>父目录</b>，不是 <code>resume</code> 本身。改完重启 OpenCode。
+  </div>
+
+  <h3>A4. 建工作目录</h3>
+  <p>把 <code>resume\examples\demo-project</code> 复制成：</p>
+<pre>C:\Users\你的用户名\Documents\resume-project</pre>
+  <p>然后对 Agent 说：</p>
+<pre>用 resume Skill，帮我做一版简历。</pre>
+  <p class="small">第一次先用 demo 试跑，确认能出 PDF/DOCX，再换成自己的内容。</p>
+</section>
+
+<!-- ================= 3.5 ================= -->
+<section class="page-break">
+  <h2><span class="no">03+</span> OpenCode 版第一次出稿</h2>
+  <p>如果不想等 Agent，也可以直接跑：</p>
+<pre>$P = "C:\Users\你的用户名\Documents\resume-project"
+$SK = "C:\Users\你的用户名\opencode-skills\resume"
+
+python "$SK\scripts\render_resume.py" --mode mentor --layout classic-2p `
+  --content "$P\resume-content.json" --profile "$P\profile.json" `
+  --outdir "$P\_out" --force</pre>
+
+  <p>成功后会看到：</p>
+<pre>_out\
+├── resume-mentor.docx
+├── resume-mentor.pdf
+├── resume-mentor.txt
+├── resume-mentor.html
+├── resume-mentor.md
+└── render-report.json</pre>
+
+  <h3>常见卡点</h3>
+  <table>
+    <thead><tr><th style="width:34%">现象</th><th>处理</th></tr></thead>
+    <tbody>
+      <tr><td>OpenCode 找不到 resume Skill</td><td>检查 <code>skills.paths</code> 是否是父目录；目录里要有 <code>SKILL.md</code>；重启 OpenCode</td></tr>
+      <tr><td>PDF 生成失败</td><td>装 Edge，或 <code>python -m playwright install chromium</code></td></tr>
+      <tr><td>提示 <code>No module named docx</code></td><td><code>python -m pip install -r requirements.txt</code></td></tr>
+      <tr><td>中文显示成方块</td><td>安装微软雅黑，或改 <code>profile.json</code> 的 <code>font.east_asia</code></td></tr>
+    </tbody>
+  </table>
+
+  <div class="callout">
+    <b>正常使用不需要签字：</b>导师稿/美化稿直接出；只有正式投递终审才需要说一句“确认无误”。
+  </div>
+</section>
+
+<!-- ================= 4 ================= -->
+<section class="page-break">
+  <h2><span class="no">04</span> 路线 B：通用 CLI 版</h2>
+  <h3>B1. 放 Skill</h3>
+  <p>把 <code>resume-cli</code> 文件夹放到任意位置：</p>
+<pre>C:\tools\resume-skill\
+├── resume.py
+├── scripts\
+├── templates\
+├── examples\
+├── requirements.txt
+└── INSTALL-generic.md</pre>
+
+  <h3>B2. 装依赖</h3>
+<pre>cd C:\tools\resume-skill
+python -m pip install -r requirements.txt
+
+# 没有 Edge 时：
+python -m playwright install chromium</pre>
+
+  <h3>B3. 自检</h3>
+<pre>python resume.py doctor
+python resume.py layouts</pre>
+  <p><code>doctor</code> 会检查 Python、依赖、Edge/Word、模板和 demo；<code>layouts</code> 会列出三套版式。</p>
+
+  <h3>B4. 建项目</h3>
+<pre>python resume.py init --dest .\my-resume</pre>
+  <p>会从虚构 demo 复制一份项目。然后编辑：</p>
+<pre>my-resume\
+├── claims-ledger.json
+├── resume-content.json
+└── profile.json</pre>
+  <p class="small">也可以让任何 Agent 直接改这三个文件；不需要 OpenCode。</p>
+</section>
+
+<!-- ================= 4.5 ================= -->
+<section class="page-break">
+  <h2><span class="no">04+</span> CLI 版第一次出稿</h2>
+  <h3>导师稿（默认）</h3>
+<pre>python resume.py build --project .\my-resume --mode mentor --layout classic-2p</pre>
+  <p>产物在 <code>my-resume\_out\mentor-classic-2p\</code>：</p>
+<pre>resume-mentor.docx / .pdf / .txt
+resume-qc.json
+render-report.json</pre>
+
+  <h3>只排版</h3>
+<pre>python resume.py build --project .\my-resume --mode beautify --layout classic-2p</pre>
+  <p>产物在 <code>_out\beautify-classic-2p\</code>，不改内容、不做审计。</p>
+
+  <h3>正式投递</h3>
+<pre>python resume.py build --project .\my-resume --mode auditor --layout classic-2p --confirm</pre>
+  <p><code>--confirm</code> 表示“用户已说确认无误”；自动写 <code>_audit\manual.json</code>，不需要手填。产物在 <code>_out\auditor-classic-2p\</code>，文件名 <code>resume-final.*</code>。</p>
+
+  <h3>分步命令</h3>
+<pre>python resume.py qc --project .\my-resume --mode mentor
+python resume.py render --project .\my-resume --mode mentor --layout classic-2p</pre>
+</section>
+
+<!-- ================= 5 ================= -->
+<section class="page-break">
+  <h2><span class="no">05</span> 三种用法与确认</h2>
+  <table>
+    <thead><tr><th style="width:18%">用法</th><th style="width:30%">你说 / 你跑</th><th>你会得到</th></tr></thead>
+    <tbody>
+      <tr><td><b>导师稿</b></td><td>“帮我优化简历” / <code>--mode mentor</code></td><td><code>resume-mentor.*</code> + 风险清单；不需要确认</td></tr>
+      <tr><td><b>美化稿</b></td><td>“只排版，不改内容” / <code>--mode beautify</code></td><td><code>resume-render.*</code>；不做内容审计，不需要确认</td></tr>
+      <tr><td><b>正式终审</b></td><td>“走终审，确认无误” / <code>--mode auditor --confirm</code></td><td><code>resume-final.*</code>；只在这一步出现一次确认</td></tr>
+    </tbody>
+  </table>
+
+  <div class="callout">
+    <b>“确认无误”不是签字。</b>它只做两件事：确认经历/数字/责任边界是你认可的；写一条内部审计记录。你不需要编辑 JSON，也不需要填表。
+  </div>
+
+  <h3>为什么只有终审要确认</h3>
+  <p>导师稿是“先改先看”，美化稿是“只调样式”，都不应该拦你。正式终审是最后一关，确认一次可以避免 AI 替你编数字或冒领责任。</p>
+
+  <div class="callout warn">
+    <b>不要跳过确认直接投导师稿。</b>导师稿可能还有未确认的表述；正式投递请走终审。
+  </div>
+</section>
+
+<!-- ================= 6 ================= -->
+<section class="page-break">
+  <h2><span class="no">06</span> 三种版式</h2>
+  <table>
+    <thead><tr><th style="width:20%">版式</th><th style="width:10%">页数</th><th style="width:30%">适合</th><th>注意</th></tr></thead>
+    <tbody>
+      <tr><td><b>classic-2p</b></td><td>2</td><td>正式投递、金融/信用研究</td><td>默认；不精简内容；DOCX 可二编</td></tr>
+      <tr><td><b>compact-1p</b></td><td>1</td><td>一页版、校招/转岗/精简投递</td><td>会精简：研究 1 条、荣誉 1 条、每段经历 2 条、能力 4 条</td></tr>
+      <tr><td><b>sidebar-2p</b></td><td>2</td><td>邮件附件、个人网站、视觉预览</td><td>只出 HTML/PDF/TXT/MD；不出 DOCX；不能用于正式终审</td></tr>
+    </tbody>
+  </table>
+
+  <h3>怎么选</h3>
+  <ul>
+    <li>正式投递：<b>classic-2p</b>。</li>
+    <li>对方只要一页：<b>compact-1p</b>，先看 PDF 能不能接受精简。</li>
+    <li>想要视觉差异：<b>sidebar-2p</b>，只当预览，不要用于 ATS/正式投递。</li>
+  </ul>
+
+  <div class="callout warn">
+    <b>美化模式不应用 compact 的精简规则。</b>用 <code>beautify + compact-1p</code> 很可能页数不符；先手动精简内容，或换 <code>classic-2p</code>。
+  </div>
+</section>
+
+<!-- ================= 7 ================= -->
+<section class="page-break">
+  <h2><span class="no">07</span> 文件与修改</h2>
+  <table>
+    <thead><tr><th style="width:34%">文件</th><th>用途</th></tr></thead>
+    <tbody>
+      <tr><td><code>resume-final.docx / .pdf / .txt</code></td><td>正式终稿；<code>.txt</code> 用于网申粘贴，无照片/无免责</td></tr>
+      <tr><td><code>resume-mentor.docx / .pdf</code></td><td>导师稿，先改再用；不建议直接投</td></tr>
+      <tr><td><code>resume-render.docx / .pdf</code></td><td>美化稿，未审计</td></tr>
+      <tr><td><code>*.html</code></td><td>浏览器预览</td></tr>
+      <tr><td><code>_audit\manual.json</code></td><td>内部审计日志；正常不用看</td></tr>
+    </tbody>
+  </table>
+
+  <h3>改文字</h3>
+  <p>直接说：“把第二段经历的第 2 条改成……”。Agent 改完会重新出 Word/PDF。</p>
+
+  <h3>改版式 / 照片</h3>
+  <p>说：“换成紧凑一页”“主色换成深蓝”“换一张照片”“不要照片”。</p>
+
+  <h3>改 Word</h3>
+  <p>Word 是给你二编的。改完可以：直接另存 PDF 投递；或把改动告诉 Agent，回填后重新生成，保证各版本一致。</p>
+  <div class="callout">
+    <b>Word 改动不会自动同步到 PDF。</b>要一致，就让 Agent 回填源文件后重新生成。
+  </div>
+</section>
+
+<!-- ================= 8 ================= -->
+<section class="page-break">
+  <h2><span class="no">08</span> 常见问题</h2>
+
+  <h3>导师稿和终稿有什么区别？</h3>
+  <p>导师稿是“先改先看”的版本，带风险提示；终稿是确认后生成的正式投递版。</p>
+
+  <h3>为什么正式投递要我说“确认无误”？</h3>
+  <p>不是让你签字，是最后确认“这些经历、数字、责任边界是我认可的”。确认后系统只记一条内部日志，不需要你填表。</p>
+
+  <h3>美化版能直接投吗？</h3>
+  <p>它只保证排版，不保证内容。可以投，但风险你自己承担；正式岗位建议走终审。</p>
+
+  <h3>为什么 PDF 和 Word 页数不一样？</h3>
+  <p>以 PDF 为准。Word 在不同电脑上会重排；Word 只作二编。</p>
+
+  <h3>紧凑一页为什么少了几段？</h3>
+  <p>一页放不下全部内容，版式会主动精简。不能接受就换经典双页。</p>
+
+  <h3>侧栏版为什么没有 Word？</h3>
+  <p>侧栏版是视觉版式，做成 Word 会破坏排版和 ATS；它只出 PDF/HTML。</p>
+
+  <h3>手机号、照片会被上传吗？</h3>
+  <p>不会。所有文件都在本地项目目录里处理。</p>
+
+  <h3>正式终稿为什么没有生成？</h3>
+  <p>还没说“确认无误”。说一句后，Agent 会加 <code>--confirm</code> 自动写审计记录并出 <code>resume-final.*</code>。</p>
+</section>
+
+<!-- ================= 9 ================= -->
+<section class="page-break">
+  <h2><span class="no">09</span> 命令速查</h2>
+
+  <h3>OpenCode 版</h3>
+<pre># 列版式
+python "$SK\scripts\render_resume.py" --list-layouts
+
+# 导师稿
+python "$SK\scripts\render_resume.py" --mode mentor --layout classic-2p `
+  --content "$P\resume-content.json" --profile "$P\profile.json" `
+  --outdir "$P\_out" --force
+
+# 正式终审（用户说确认后）
+python "$SK\scripts\resume_qc.py" --mode auditor --stage final --confirm `
+  --ledger "$P\claims-ledger.json" --content "$P\resume-content.json" `
+  --out "$P\_out\resume-qc-final.json"
+
+python "$SK\scripts\render_resume.py" --mode auditor --layout classic-2p `
+  --content "$P\resume-content.json" --profile "$P\profile.json" `
+  --outdir "$P\_out\final" `
+  --qc "$P\_out\resume-qc-final.json" --require-qc --verify-docx</pre>
+
+  <h3>通用 CLI 版</h3>
+<pre>python resume.py doctor
+python resume.py layouts
+python resume.py init --dest .\my-resume
+
+python resume.py build --project .\my-resume --mode mentor --layout classic-2p
+python resume.py build --project .\my-resume --mode beautify --layout classic-2p
+python resume.py build --project .\my-resume --mode auditor --layout classic-2p --confirm
+
+python resume.py qc --project .\my-resume --mode mentor
+python resume.py render --project .\my-resume --mode mentor --layout classic-2p</pre>
+
+  <h3>自检</h3>
+<pre>python tests\run_fixtures.py    # 5/5
+python tests\run_confirm.py     # 6/6
+python tests\run_layouts.py     # 12/12（默认 demo）</pre>
+</section>
+
+<!-- ================= 10 ================= -->
+<section class="page-break">
+  <h2><span class="no">10</span> 安全与打包</h2>
+
+  <h3>不要分享什么</h3>
+  <ul>
+    <li>真实 <code>claims-ledger.json</code>：含真实经历与责任边界；</li>
+    <li>真实 <code>resume-content.json</code>：含手机号、邮箱、生日；</li>
+    <li><code>assets\your-photo.jpg</code>：证件照；</li>
+    <li>原始简历 DOCX/PDF。</li>
+  </ul>
+
+  <h3>分享什么</h3>
+  <ul>
+    <li><code>resume-opencode.zip</code>：OpenCode 版 Skill + demo；</li>
+    <li><code>resume-cli.zip</code>：通用 CLI 版 + demo；</li>
+    <li>两个包里的 <code>demo-project</code> 都是虚构数据。</li>
+  </ul>
+
+  <h3>重新打包</h3>
+<pre>powershell -ExecutionPolicy Bypass -File .\package.ps1</pre>
+  <p>生成两个 zip，自动排除 <code>_archive</code>、<code>_drafts</code>、<code>__pycache__</code>、<code>_audit</code> 和测试生成的 QC JSON。</p>
+
+  <div class="callout warn">
+    <b>一句话：</b>Skill 可以分享，真实简历不行。给别人用，只发 Skill + demo。
+  </div>
+
+  <div class="footer-note">
+    简历 Skill · 安装与使用说明 · v2.0 · 2026-12<br>
+    正常出稿不需要签字；正式投递只需要一句“确认无误”。
+  </div>
+</section>
+
+<section class="page-break">
+  <h2><span class="no">11</span> 反馈与版本</h2>
+
+  <div class="card">
+    <div class="kv">
+      <b>维护者</b><span>Yu</span>
+      <b>版本</b><span>v2.0 · 2026-12</span>
+      <b>适用</b><span>OpenCode 版 / 通用 CLI 版</span>
+      <b>反馈</b><span>通过获取本文件的渠道；或项目 GitHub Issues</span>
+      <b>许可</b><span>MIT</span>
+    </div>
+  </div>
+
+  <div class="callout">
+    <b>正常使用不需要签字。</b>导师稿/美化稿直接出；正式投递终审只需要一句“确认无误”。确认后系统自动写一条内部审计记录，不需要你编辑 JSON。
+  </div>
+
+  <h3>版本边界</h3>
+  <ul>
+    <li>本说明书不包含任何真实简历、手机号、邮箱、照片或客户信息；</li>
+    <li>示例项目 <code>demo-project</code> 全部为虚构数据，可直接分享；</li>
+    <li>真实项目目录请只留在本地，不要打包给他人。</li>
+  </ul>
+
+  <div class="footer-note">
+    简历 Skill · 安装与使用说明 · v2.0 · 2026-12<br>
+    维护者：Yu
+  </div>
+</section>
+
+</body>
+</html>

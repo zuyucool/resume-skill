@@ -1,0 +1,20 @@
+{
+  "meta": {
+    "candidate": "测试候选人",
+    "note": "fixture"
+  },
+  "claims": [
+    {
+      "id": "c1",
+      "source_fact": "2024-2025 主导城投债评级模型建设，覆盖 12 家平台",
+      "candidate_wording": "主导城投债评级模型建设，覆盖 12 家平台。",
+      "sources": [
+        "fixture"
+      ],
+      "responsibility_level": "主导方案或交付",
+      "verification_status": "已确认",
+      "boundary": "本人独立负责模型设计与落地",
+      "last_verified": "2026-11-30"
+    }
+  ]
+}

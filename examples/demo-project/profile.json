@@ -1,0 +1,65 @@
+{
+  "schema_version": "1.0",
+  "layout": "classic-2p",
+  "template": "classic-blue",
+  "page": {
+    "size": "A4",
+    "target_pages": 2,
+    "margins_mm": {
+      "top": 14,
+      "right": 17,
+      "bottom": 15,
+      "left": 17
+    },
+    "docx_margins_mm": {
+      "top": 12,
+      "right": 16,
+      "bottom": 12,
+      "left": 16
+    }
+  },
+  "font": {
+    "latin": "Calibri",
+    "east_asia": "微软雅黑",
+    "body_pt": 10,
+    "name_pt": 24,
+    "section_pt": 11.2,
+    "line_height": 1.55
+  },
+  "colors": {
+    "ink": "#22303A",
+    "muted": "#647682",
+    "accent": "#2E86AB",
+    "accent2": "#4FA8A0",
+    "accent3": "#F2A65A",
+    "line": "#D6E6EC",
+    "soft": "#EAF6FA",
+    "soft2": "#FFF6EC"
+  },
+  "photo": {
+    "path": "",
+    "in_pdf": false,
+    "in_docx": false
+  },
+  "header": {
+    "badge": "FRM",
+    "show_badge": true
+  },
+  "footer": {
+    "name": "张三",
+    "role": "信用研究 / 固定收益投资",
+    "page_numbers": true
+  },
+  "outputs": {
+    "md": true,
+    "docx": true,
+    "pdf": true,
+    "html": true,
+    "txt": true
+  },
+  "disclaimer": {
+    "mentor_in_docx": true,
+    "mentor_in_pdf": true,
+    "beautify_in_docx": true
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "schema_version": "1.0",
+  "page": {
+    "size": "A4",
+    "target_pages": 1,
+    "margins_mm": {
+      "top": 14,
+      "right": 17,
+      "bottom": 15,
+      "left": 17
+    }
+  },
+  "font": {
+    "latin": "Calibri",
+    "east_asia": "微软雅黑",
+    "body_pt": 10,
+    "name_pt": 24,
+    "section_pt": 11.2,
+    "line_height": 1.55
+  },
+  "photo": {
+    "path": "",
+    "in_pdf": false,
+    "in_docx": false
+  },
+  "outputs": {
+    "md": true,
+    "docx": true,
+    "pdf": true,
+    "html": true,
+    "txt": true
+  }
+}

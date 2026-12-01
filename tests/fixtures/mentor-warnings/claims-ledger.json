@@ -1,0 +1,20 @@
+{
+  "meta": {
+    "candidate": "测试候选人",
+    "note": "fixture"
+  },
+  "claims": [
+    {
+      "id": "c1",
+      "source_fact": "2024-2025 参与城投债研究",
+      "candidate_wording": "参与城投债研究 【待本人确认：责任级别：未补充】",
+      "sources": [
+        "fixture"
+      ],
+      "responsibility_level": "待本人确认",
+      "verification_status": "待确认",
+      "boundary": "参与",
+      "last_verified": null
+    }
+  ]
+}

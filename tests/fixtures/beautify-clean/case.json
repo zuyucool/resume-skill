@@ -1,0 +1,6 @@
+{
+  "mode": "beautify",
+  "stage": "draft",
+  "expected_status": "rendered",
+  "expected_exit": 0
+}
