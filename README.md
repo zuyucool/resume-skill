@@ -1,5 +1,7 @@
 # resume-skill
 
+[English](README.en.md) | 中文
+
 把简历从「职责型」改成「证据型」：审计 → 改写 → 门禁 → 排版导出。  
 一套核心，两种入口：**OpenCode 版** 和 **通用 CLI 版**。
 
@@ -62,7 +64,7 @@ python resume.py layouts
 - 先选版本：[`INSTALL.md`](INSTALL.md)
 - OpenCode：[`INSTALL-opencode.md`](INSTALL-opencode.md)
 - 通用 CLI：[`INSTALL-generic.md`](INSTALL-generic.md)
-- PDF 手册：[`dist/resume-skill-manual.pdf`](dist/resume-skill-manual.pdf)
+- PDF 手册：[`dist/resume-skill-manual.pdf`](dist/resume-skill-manual.pdf) · English: [`dist/resume-skill-manual-en.pdf`](dist/resume-skill-manual-en.pdf)
 
 ## 目录
 

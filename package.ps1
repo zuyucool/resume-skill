@@ -31,6 +31,9 @@ Copy-Item (Join-Path $root "examples\demo-project") (Join-Path $oc "demo-project
 if (Test-Path (Join-Path $root "dist\resume-skill-manual.pdf")) {
     Copy-Item (Join-Path $root "dist\resume-skill-manual.pdf") (Join-Path $oc "manual.pdf") -Force
 }
+if (Test-Path (Join-Path $root "dist\resume-skill-manual-en.pdf")) {
+    Copy-Item (Join-Path $root "dist\resume-skill-manual-en.pdf") (Join-Path $oc "manual-en.pdf") -Force
+}
 New-Zip $oc (Join-Path $dist "resume-opencode.zip")
 
 # CLI edition: same core, no SKILL.md / no OpenCode install doc
@@ -42,6 +45,9 @@ Remove-Item (Join-Path $cli "resume-cli\INSTALL-opencode.md") -Force -ErrorActio
 Remove-Item (Join-Path $cli "resume-cli\INSTALL.md") -Force -ErrorAction SilentlyContinue
 if (Test-Path (Join-Path $root "dist\resume-skill-manual.pdf")) {
     Copy-Item (Join-Path $root "dist\resume-skill-manual.pdf") (Join-Path $cli "manual.pdf") -Force
+}
+if (Test-Path (Join-Path $root "dist\resume-skill-manual-en.pdf")) {
+    Copy-Item (Join-Path $root "dist\resume-skill-manual-en.pdf") (Join-Path $cli "manual-en.pdf") -Force
 }
 New-Zip $cli (Join-Path $dist "resume-cli.zip")
 

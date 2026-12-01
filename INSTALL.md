@@ -26,6 +26,7 @@
 - `dist/resume-opencode.zip`：OpenCode 版（含 `SKILL.md`）
 - `dist/resume-cli.zip`：通用 CLI 版（含 `resume.py`，不含 `SKILL.md`）
 - `dist/resume-skill-manual.pdf`：安装与使用说明（两个 zip 里也各带一份 `manual.pdf`）
+- `dist/resume-skill-manual-en.pdf`：English edition（两个 zip 里也各带一份 `manual-en.pdf`）
 
 两个包都带虚构的 `demo-project`，可直接试跑；不包含真实简历/PII。
 
